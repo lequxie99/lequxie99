@@ -1,16 +1,35 @@
-## Hi there 👋
+L E X I
 
-<!--
-**lequxie99/lequxie99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0d0d0d&height=180&section=header&text=LEXI&fontSize=65&fontColor=ffffff&fontAlignY=50&desc=BUILDING%20BEYOND%20LIMITS&descSize=13&descColor=c0c0c0" width="100%" />
+</p><p align="center">
+  <b>Exploring technology. Designing possibilities.</b>
+</p>---
 
-Here are some ideas to get you started:
+ABOUT ME
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+- Interested in AI, robotics and human-centered technology.
+- Exploring the intersection of design and engineering.
+- Learning by building, experimenting and creating.
+
+CURRENTLY LEARNING
+
+"Python" · "HTML" · "CSS" · "AI"
+
+INTERESTS
+
+- Robotics & Electronics
+- UI/UX Design
+- Artificial Intelligence
+- Creative Technology
+
+PROJECTS
+
+- ZEN — My project space and experiments.
+
+---
+
+<p align="center">
+  <i>Think. Design. Build. Repeat.</i>
+</p>
 -->
