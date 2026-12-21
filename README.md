@@ -1,7 +1,7 @@
 L E Q U X I E
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=090909&height=210&section=header&text=LEQUXIE&fontSize=58&fontColor=F2F2F2&fontAlignY=42&desc=DESIGN%20%E2%80%A2%20ENGINEERING%20%E2%80%A2%20INTELLIGENCE&descSize=11&descColor=B8B8B8&descAlignY=67" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=090909&height=210&section=header&text=LEQUXIE&fontSize=58&fontColor=F2F2F2&fontAlignY=42&desc=DESIGN%20%E2%80%A2%20TECHNOLOGY%20%E2%80%A2%20INTELLIGENCE&descSize=11&descColor=B8B8B8&descAlignY=67" width="100%" />
 </p><p align="center">
   <samp>INTERFACE DESIGNER / TECHNOLOGY ENTHUSIAST / ASPIRING AI & ROBOTICS DESIGNER</samp>
 </p><p align="center">
